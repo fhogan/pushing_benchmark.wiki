@@ -28,5 +28,7 @@
 
 `cd /home/mcube/pushing_benchmark/catkin_ws/src/push_control/src/egm`
 
+`protoc --cpp_out=. egm.proto`
+
 `g++ egm-sensor-linux.cpp egm.pb.cc PracticalSocket/PracticalSocket.cpp 'pkg-config --cflags --libs protobuf' -o egm-sensor-linux`
 
