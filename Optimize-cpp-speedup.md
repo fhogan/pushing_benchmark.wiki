@@ -1,0 +1,1 @@
+Compile with `catkin_make -DCMAKE_CXX_FLAGS=-Ofast`
