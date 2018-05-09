@@ -1,4 +1,4 @@
-Download Google Protobuf from github
+# Download Google Protobuf from github
 
 `cd ~/software`
 
@@ -24,9 +24,9 @@ Download Google Protobuf from github
 
 `g++ egm-sensor-linux.cpp egm.pb.cc PracticalSocket/PracticalSocket.cpp `pkg-config --cflags --libs protobuf` -o egm-sensor-linux`
 
-Compile Google Protobuf for repo
+# Compile Google Protobuf for repo
 
 `cd /home/mcube/pushing_benchmark/catkin_ws/src/push_control/src/egm`
 
-`g++ egm-sensor-linux.cpp egm.pb.cc PracticalSocket/PracticalSocket.cpp `pkg-config --cflags --libs protobuf` -o egm-sensor-linux`
+`g++ egm-sensor-linux.cpp egm.pb.cc PracticalSocket/PracticalSocket.cpp 'pkg-config --cflags --libs protobuf' -o egm-sensor-linux`
 
